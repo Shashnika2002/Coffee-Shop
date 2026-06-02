@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu - L'ARÔME</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="relative bg-coffee-dark">
+  <!-- Navbar -->
+  <nav class="fixed w-full z-50 transition-all duration-300 bg-coffee-dark/95 backdrop-blur-md border-b border-white/5"
+    id="navbar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-24">
+        <div class="flex-shrink-0">
+          <a href="index.html" class="font-serif text-3xl tracking-widest text-white drop-shadow-md">L'ARÔME</a>
+        </div>
+        <div class="hidden md:block">
+          <div class="ml-10 flex items-baseline space-x-10">
+            <a href="index.html"
+              class="text-gray-300 hover:text-coffee-accent px-3 py-2 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Home</a>
+            <a href="menu.html"
+              class="text-coffee-accent px-3 py-2 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Menu</a>
+            <a href="contact.html"
+              class="text-gray-300 hover:text-coffee-accent px-3 py-2 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Contact</a>
+          </div>
+        </div>
+        <div class="-mr-2 flex md:hidden">
+          <button type="button" id="mobile-menu-btn"
+            class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-white/10 focus:outline-none transition-colors">
+            <span class="sr-only">Open main menu</span>
+            <svg class="block h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="md:hidden hidden bg-coffee-dark/95 backdrop-blur-xl border-t border-white/5" id="mobile-menu">
+      <div class="px-2 pt-4 pb-6 space-y-2 text-center">
+        <a href="index.html"
+          class="text-gray-300 hover:text-coffee-accent block px-3 py-4 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Home</a>
+        <a href="menu.html"
+          class="text-coffee-accent block px-3 py-4 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Menu</a>
+        <a href="contact.html"
+          class="text-gray-300 hover:text-coffee-accent block px-3 py-4 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Menu Header -->
+  <header class="pt-40 pb-20 px-4 text-center">
+    <h1 class="text-5xl md:text-7xl font-serif text-white mb-4 opacity-0 animate-fade-in-up"
+      style="animation-fill-mode: forwards;">Our Selection</h1>
+    <div class="w-24 h-px bg-coffee-accent mx-auto mb-6 opacity-0 animate-fade-in-up"
+      style="animation-delay: 0.2s; animation-fill-mode: forwards;"></div>
+    <p class="text-gray-400 max-w-2xl mx-auto font-light tracking-wide opacity-0 animate-fade-in-up"
+      style="animation-delay: 0.4s; animation-fill-mode: forwards;">Discover our meticulously crafted beverages, made
+      from the finest single-origin beans.</p>
+  </header>
+
+  <!-- Menu Grid -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-32">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+      <!-- Item 1 -->
+      <div
+        class="group bg-coffee flex flex-col rounded-sm overflow-hidden border border-white/5 hover:border-coffee-accent/30 transition-colors duration-500 hover:shadow-2xl hover:shadow-coffee-accent/5">
+        <div class="aspect-[4/3] overflow-hidden relative">
+          <img src="/public/menu/coffee1.jpeg" alt="Espresso"
+            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-1000 ease-in-out" />
+          <div class="absolute inset-0 bg-gradient-to-t from-coffee to-transparent opacity-80"></div>
+          <h3 class="absolute bottom-6 left-6 text-3xl font-serif text-white tracking-wide">Espresso</h3>
+          <span class="absolute bottom-7 right-6 text-xl text-coffee-accent font-medium">$4.50</span>
+        </div>
+        <div class="p-8 flex-1 flex flex-col">
+          <p class="text-gray-400 font-light leading-relaxed mb-6">A concentrated shot of our signature dark roast.
+            Intense, complex, with a rich crema and notes of dark chocolate and toasted almond.</p>
+          <div class="mt-auto">
+            <span class="text-xs uppercase tracking-widest text-coffee-accent/70 font-medium">Origin: Colombia,
+              Supremo</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div
+        class="group bg-coffee flex flex-col rounded-sm overflow-hidden border border-white/5 hover:border-coffee-accent/30 transition-colors duration-500 hover:shadow-2xl hover:shadow-coffee-accent/5">
+        <div class="aspect-[4/3] overflow-hidden relative">
+          <img src="/public/menu/coffee2.jpeg" alt="Latte Art"
+            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-1000 ease-in-out" />
+          <div class="absolute inset-0 bg-gradient-to-t from-coffee to-transparent opacity-80"></div>
+          <h3 class="absolute bottom-6 left-6 text-3xl font-serif text-white tracking-wide">Artisan Latte</h3>
+          <span class="absolute bottom-7 right-6 text-xl text-coffee-accent font-medium">$6.00</span>
+        </div>
+        <div class="p-8 flex-1 flex flex-col">
+          <p class="text-gray-400 font-light leading-relaxed mb-6">Silky, perfectly textured micro-foam poured over a
+            double shot of espresso. A harmonious balance of robust coffee and sweet milk, finished with beautiful latte
+            art.</p>
+          <div class="mt-auto">
+            <span class="text-xs uppercase tracking-widest text-coffee-accent/70 font-medium">Origin: Ethiopia,
+              Yirgacheffe</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div
+        class="group bg-coffee flex flex-col rounded-sm overflow-hidden border border-white/5 hover:border-coffee-accent/30 transition-colors duration-500 hover:shadow-2xl hover:shadow-coffee-accent/5">
+        <div class="aspect-[4/3] overflow-hidden relative">
+          <img src="/public/menu/coffee3.jpeg" alt="Cappuccino"
+            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-1000 ease-in-out" />
+          <div class="absolute inset-0 bg-gradient-to-t from-coffee to-transparent opacity-80"></div>
+          <h3 class="absolute bottom-6 left-6 text-3xl font-serif text-white tracking-wide">Cappuccino</h3>
+          <span class="absolute bottom-7 right-6 text-xl text-coffee-accent font-medium">$5.50</span>
+        </div>
+        <div class="p-8 flex-1 flex flex-col">
+          <p class="text-gray-400 font-light leading-relaxed mb-6">Equal parts espresso, steamed milk, and airy milk
+            foam. A classic Italian preparation that delivers a bold coffee flavor wrapped in a delicate, frothy
+            texture.</p>
+          <div class="mt-auto">
+            <span class="text-xs uppercase tracking-widest text-coffee-accent/70 font-medium">Origin: Brazil,
+              Cerrado</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-coffee-DEFAULT py-16 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
+      <h3 class="font-serif text-3xl text-white tracking-[0.2em] mb-6">L'ARÔME</h3>
+      <p class="text-xs text-gray-600 tracking-wider">&copy; 2026 L'ARÔME. ALL RIGHTS RESERVED.</p>
+    </div>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - L'ARÔME</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body class="relative bg-coffee-dark min-h-screen flex flex-col">
+  <!-- Navbar -->
+  <nav class="fixed w-full z-50 transition-all duration-300 bg-coffee-dark/95 backdrop-blur-md border-b border-white/5" id="navbar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-24">
+        <div class="flex-shrink-0">
+          <a href="index.html" class="font-serif text-3xl tracking-widest text-white drop-shadow-md">L'ARÔME</a>
+        </div>
+        <div class="hidden md:block">
+          <div class="ml-10 flex items-baseline space-x-10">
+            <a href="index.html" class="text-gray-300 hover:text-coffee-accent px-3 py-2 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Home</a>
+            <a href="menu.html" class="text-gray-300 hover:text-coffee-accent px-3 py-2 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Menu</a>
+            <a href="contact.html" class="text-coffee-accent px-3 py-2 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Contact</a>
+          </div>
+        </div>
+        <div class="-mr-2 flex md:hidden">
+          <button type="button" id="mobile-menu-btn" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-white/10 focus:outline-none transition-colors">
+            <span class="sr-only">Open main menu</span>
+            <svg class="block h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="md:hidden hidden bg-coffee-dark/95 backdrop-blur-xl border-t border-white/5" id="mobile-menu">
+      <div class="px-2 pt-4 pb-6 space-y-2 text-center">
+        <a href="index.html" class="text-gray-300 hover:text-coffee-accent block px-3 py-4 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Home</a>
+        <a href="menu.html" class="text-gray-300 hover:text-coffee-accent block px-3 py-4 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Menu</a>
+        <a href="contact.html" class="text-coffee-accent block px-3 py-4 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact Section -->
+  <main class="flex-grow flex items-center justify-center pt-32 pb-20 px-4 relative z-10">
+    <div class="max-w-4xl w-full">
+      <div class="text-center mb-16">
+        <h1 class="text-5xl md:text-6xl font-serif text-white mb-4 opacity-0 animate-fade-in-up" style="animation-fill-mode: forwards;">Get in Touch</h1>
+        <div class="w-16 h-px bg-coffee-accent mx-auto mb-6 opacity-0 animate-fade-in-up" style="animation-delay: 0.2s; animation-fill-mode: forwards;"></div>
+        <p class="text-gray-400 font-light opacity-0 animate-fade-in-up" style="animation-delay: 0.4s; animation-fill-mode: forwards;">We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+      </div>
+
+      <div class="bg-coffee p-8 md:p-12 rounded-sm border border-white/5 shadow-2xl opacity-0 animate-fade-in-up" style="animation-delay: 0.6s; animation-fill-mode: forwards;">
+        <form id="contact-form" class="space-y-8">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="space-y-2">
+              <label for="name" class="block text-xs uppercase tracking-widest text-gray-400 font-medium">Name</label>
+              <input type="text" id="name" name="name" required class="w-full bg-coffee-dark border border-white/10 rounded-sm px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-coffee-accent focus:ring-1 focus:ring-coffee-accent transition-colors" placeholder="John Doe">
+            </div>
+            <div class="space-y-2">
+              <label for="email" class="block text-xs uppercase tracking-widest text-gray-400 font-medium">Email</label>
+              <input type="email" id="email" name="email" required class="w-full bg-coffee-dark border border-white/10 rounded-sm px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-coffee-accent focus:ring-1 focus:ring-coffee-accent transition-colors" placeholder="john@example.com">
+            </div>
+          </div>
+          <div class="space-y-2">
+            <label for="subject" class="block text-xs uppercase tracking-widest text-gray-400 font-medium">Subject</label>
+            <input type="text" id="subject" name="subject" required class="w-full bg-coffee-dark border border-white/10 rounded-sm px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-coffee-accent focus:ring-1 focus:ring-coffee-accent transition-colors" placeholder="How can we help?">
+          </div>
+          <div class="space-y-2">
+            <label for="message" class="block text-xs uppercase tracking-widest text-gray-400 font-medium">Message</label>
+            <textarea id="message" name="message" rows="5" required class="w-full bg-coffee-dark border border-white/10 rounded-sm px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-coffee-accent focus:ring-1 focus:ring-coffee-accent transition-colors resize-none" placeholder="Your message here..."></textarea>
+          </div>
+          
+          <!-- Status Message -->
+          <div id="status-message" class="hidden text-sm font-medium tracking-wide p-4 rounded-sm"></div>
+
+          <button type="submit" id="submit-btn" class="w-full bg-coffee-accent text-coffee-dark font-medium px-8 py-4 rounded-sm uppercase tracking-widest hover:bg-coffee-accentHover transition-colors duration-300 flex justify-center items-center">
+            <span>Send Message</span>
+            <svg id="loading-spinner" class="hidden animate-spin ml-3 h-5 w-5 text-coffee-dark" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+              <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

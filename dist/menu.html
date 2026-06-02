@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu - L'ARÔME</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="/assets/menu-N-9mToKq.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/main-BLV7fkSZ.js">
+  <link rel="stylesheet" crossorigin href="/assets/main-C9TalR8w.css">
+</head>
+<body class="relative bg-coffee-dark">
+  <!-- Navbar -->
+  <nav class="fixed w-full z-50 transition-all duration-300 bg-coffee-dark/95 backdrop-blur-md border-b border-white/5" id="navbar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-24">
+        <div class="flex-shrink-0">
+          <a href="index.html" class="font-serif text-3xl tracking-widest text-white drop-shadow-md">L'ARÔME</a>
+        </div>
+        <div class="hidden md:block">
+          <div class="ml-10 flex items-baseline space-x-10">
+            <a href="index.html" class="text-gray-300 hover:text-coffee-accent px-3 py-2 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Home</a>
+            <a href="menu.html" class="text-coffee-accent px-3 py-2 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Menu</a>
+            <a href="contact.html" class="text-gray-300 hover:text-coffee-accent px-3 py-2 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Contact</a>
+          </div>
+        </div>
+        <div class="-mr-2 flex md:hidden">
+          <button type="button" id="mobile-menu-btn" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-white/10 focus:outline-none transition-colors">
+            <span class="sr-only">Open main menu</span>
+            <svg class="block h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="md:hidden hidden bg-coffee-dark/95 backdrop-blur-xl border-t border-white/5" id="mobile-menu">
+      <div class="px-2 pt-4 pb-6 space-y-2 text-center">
+        <a href="index.html" class="text-gray-300 hover:text-coffee-accent block px-3 py-4 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Home</a>
+        <a href="menu.html" class="text-coffee-accent block px-3 py-4 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Menu</a>
+        <a href="contact.html" class="text-gray-300 hover:text-coffee-accent block px-3 py-4 text-sm uppercase tracking-[0.2em] font-medium transition-colors">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Menu Header -->
+  <header class="pt-40 pb-20 px-4 text-center">
+    <h1 class="text-5xl md:text-7xl font-serif text-white mb-4 opacity-0 animate-fade-in-up" style="animation-fill-mode: forwards;">Our Selection</h1>
+    <div class="w-24 h-px bg-coffee-accent mx-auto mb-6 opacity-0 animate-fade-in-up" style="animation-delay: 0.2s; animation-fill-mode: forwards;"></div>
+    <p class="text-gray-400 max-w-2xl mx-auto font-light tracking-wide opacity-0 animate-fade-in-up" style="animation-delay: 0.4s; animation-fill-mode: forwards;">Discover our meticulously crafted beverages, made from the finest single-origin beans.</p>
+  </header>
+
+  <!-- Menu Grid -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-32">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+      <!-- Item 1 -->
+      <div class="group bg-coffee flex flex-col rounded-sm overflow-hidden border border-white/5 hover:border-coffee-accent/30 transition-colors duration-500 hover:shadow-2xl hover:shadow-coffee-accent/5">
+        <div class="aspect-[4/3] overflow-hidden relative">
+          <img src="/assets/coffee1-F2QMZJeY.jpeg" alt="Espresso" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-1000 ease-in-out" />
+          <div class="absolute inset-0 bg-gradient-to-t from-coffee to-transparent opacity-80"></div>
+          <h3 class="absolute bottom-6 left-6 text-3xl font-serif text-white tracking-wide">Espresso</h3>
+          <span class="absolute bottom-7 right-6 text-xl text-coffee-accent font-medium">$4.50</span>
+        </div>
+        <div class="p-8 flex-1 flex flex-col">
+          <p class="text-gray-400 font-light leading-relaxed mb-6">A concentrated shot of our signature dark roast. Intense, complex, with a rich crema and notes of dark chocolate and toasted almond.</p>
+          <div class="mt-auto">
+            <span class="text-xs uppercase tracking-widest text-coffee-accent/70 font-medium">Origin: Colombia, Supremo</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="group bg-coffee flex flex-col rounded-sm overflow-hidden border border-white/5 hover:border-coffee-accent/30 transition-colors duration-500 hover:shadow-2xl hover:shadow-coffee-accent/5">
+        <div class="aspect-[4/3] overflow-hidden relative">
+          <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxIPEhERDxAQEBAVEBAVEA8VFRAWDxUQFRUWFxUSFRYYHSggGBolGxUTITEhJSkrLi4uFx8zODMtNygtLisBCgoKDQ0ODw0PFSsZFRktKy0rKy03KysrKys3LTctNy0rMTgvNystKystKy0rNysrKysrNystLSsrLTctKysrK//AABEIARMAtwMBIgACEQEDEQH/xAAcAAEAAQUBAQAAAAAAAAAAAAAAAQIDBAUHBgj/xABDEAACAQMBBQQHAwoEBwEAAAAAAQIDBBEhBRIxQWEGUXGRBxMiMkKBoVKx8BQjQ1NicoKiwdFjwuHxNFSSk6TS0xb/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAdEQEBAQACAgMAAAAAAAAAAAAAARECURKBISJh/9oADAMBAAIRAxEAPwDh4AAIkgASMkIkCUy9CWhjkpgZimUxhksRkzLWiCqZIjdJLlNAVQjurhqW2kXKsi1kCVHKZjVYGRvlEgMQF2UO4ttBEAAAAAAAAAAAAAAAAAAC7SL+SxTZcTArTLkWWSqMgL0kY7Ze4lE4agUxIkXIlFQClMVoriilEzegFggkAQAAAAAAAAAAAAAEkEoCtFcGUIqi/uAryChMlMC9TZexvLqY0XgvU5LPUClaFFbXUv1Y8yFTyBiCT0K61PdePIsSYFLAAAAAAAAAQAAAAATgCCUgirAEokgASSikqiATwXqfH5FtLJfjEC7nQpehMFzMe5q64RRTXqZMYmTyQQAAAAAAAAAQAJAAAqiUlcVoBWmUshE5AEsJDAEFSRMIZMuhQT1l5cwKKNPPBGXC1fPRF6EuUUki3eycVx5alGLdV1HSJrm8iUskEAAAAAAAAAAAQAAJBBIAlMgAVbxKkUEoC5xKuBFNFUgLsHon4kwqdO4tU3y6lSKNrY+018tSNqUt6LxxyU2D3Wny5mdf0vZbWqzn5alHlWiDKvqO68rg/vMUyAAAAAAAAAAAgMAAAABJAAkEEgZttT3sNfMplBlNjUcZaeT4PozYXFFPWOiazju6FGux5lfMqa7/AMdRcx3WvBfj7mBsreGmTaWFVSW7LVc0YNkswT70VW9TdkUWtr7NcYvCylqu886e+pVFJYfDvPMbe2eqb34e63quXihYNQADIAAAAAADAEAAAAAAAAEkAC5ReGjcUpZWO5mmhxXijaWz9nOeb8iwU3MN+ajD3ny5ZZRtTCksardST71HRPywX6c8Jza1k3GLXdzflp8y3WipLHkwNhsp/mo+L8ssXESdnw3YQT46vzf+5kTpb2hRFnWaS7uRb29JSg+i+vEvOG6tO41O1Lj2Wu94/v8AjqBpwCDIkAAAQSABAAAAAAAAAAAACUZkqmIJd/8Acw4mXTW9KK5Rim/x5AZVV7u7HilFJ+PFvzbLtKG9hd/4ZZqccmw2dS1zxKNhGjpw5LHgHDRvkuplRj3mLtNYUYp8XmXguXm35Ghr7y7UY/15f6nnq9VyefIy9sVs1N34YpJL5ZyYBmgACCSCSAAAAAAAAAAAAAAAAAKomZThuxXfLD+XL+5Zs6G+9fdWrf8AQyqj3n+OAFyMMpJG9sqeFheZrbaGhtLV/wBTUGbHkvD8fUxNqLNSXRRX0y/q2Z9tHOH3avwRg1Mubzzb06vU0PJbVjio/BfcYhve09nu1U17rpxa+uUaNoxRAAIAAAAAAAAAAAAAAAABetbeVSSjFa/cu9nUOyfohlUpQudpVJW9OaUoW0EvymUXqnNvSnpyw3rrhntLLs7s+0WLezo5+3UXrpvq3UyvJIDiDppYo0szl9mOs2/BamTa9n7uXtKzvJLpb3DX0id1V3NaRk4x+zH2Y+S0I9fJ8ZN/Nk1XJrfsxe4/4K6/7NVfejMs+zl3qpWl0sP9TWxjn8PQ6hGZV6x948zHNLq2rUY4qU6tP7W9CcUl80WKFH1mW/ahj550xJPkzq9G6nF6Tkvmy7VulPScKdRftwhJ+OWuJqczHGO0ll7r46aPvX9zx20LXd9pfM+hdqbEs7mOJ0pUnnSdKWNX+zLKx00PDdovR3VhCc7eauqW68qMXGvFYerp5eUu+LfghsqOSAAgAAAAAAAAAAAAABk7MqbtajJpSSq024vg0pJ4fQxiU8ariB9T1No/lyVSk95qK3qX6SLxq93jJdUam5rxhneeMcenieMo3LjiUW0+Ka0a8GZ9bbLrxUbqFO5jy9bHM0ulRYmvkzNrUjKuO1NtDTf3n3Rw/uMOXbWkuFKo/JGHU2TY1OFO4ov/AA6ylHyqxk/5iy+zNB+5d1I9J0Iv6xqf0M+2vr0zn26gv0MvDKyXaXbaDTzRkvmjUPsovhu6L8YV4/dFkrsrL/mbX/yf/kPH9NnTeUu2FF+9GpH5Gwt+0NCr7tRZ6ppnmo9ln8V5RXSMa8vvii9/+ct/0lxUn+5RjD6ym/uGXs3i9bC43uDT8GbLZblvrd4prL5JdTyezpUbVYpQq1O51qspJeEYKK88m52JtKrWrQ35exGUcQilGCbfHdXzLIzycb9KdrTpbVvYUUlT9ZGWF7u9OnCc8fxSloeTO07T9FFS5u7q6v7ylb0alxVlThTTqVpU3J7i5KL3d3v8BU9Gex37EbjaPrPtfmJLPWCgng2y4sD1HbPsXV2Y4zVSNzazeKV1BNR3sZ9XUi9YTxl4fFLRvDx5cAAAAAAAAAAAAMrZ2za1zNU7elUr1H8FOMpSx34S0XU9xsr0QbRq4dd0LSOdVUnvVcfuU1LXo2gNjZVN+lSl304Pziio3VbsnUsqVOnvq4UYpb8YuL04ew2/NN8ORp6lNp9SVqJiy9CRjxLsGTFZcJMuxkY9ORfgyYL6YwSmCopwbTYcJZk454Tz8qVRr67prcG2tLGvVtLuFrFuvOlVhSxJQxKSis7zaw8OXMsSud+kXtXVjN2dCpKO4kriom99z50k+SWieOLynwOewk0008NNNNaNNcGmbjbvZa+ssu7ta9Jc6kot0st/rI5i3nqY/Z/Yla/rwt7aO9OXF/BCC96pN8or+yWW0io6DSv53mxqsrjMm41oSm/jnbqNSnW/e1cG+eH368sOmekW8o2NvR2bay3lCnic+bTealR9Zy+ifQ5mAAAAAAAABVTpuTUYpyk2lGKWZOT0SS5s7H2K9Dq3Y1tqt5esbOEmmk1+mmtU/wBmPDv4o1voF2JCtcVrqpHedvGCop4wqtTezPxUYtL97PFHdQMbZFjSt4ept6VOhT5QpxUU31xxfV6mX+RR6ltouwqyXP7io1229nL1eVqjwG1LPXVZOpVZOcXF4w13Hi9sWmG9ODIrxU7Zd2ClUDa16XQserCseFAyKdu+hchAyqcCGrUKDLsbbqZMIF6ECjHoWqbWmT3HZm0xGUktM7q+SWTzuz6GXk9VDaELanGCw5Li+OZPV4XPUIz60txNyeFh6d/THceZtdk0pyqu1o0bWnUf5+tTpxg6slnEVupb2reX1ZsqVrUuHv18xp8qfCc/3u5dDaSSwkkoxSworRJAfNnpC9HV/Zyq3UpfllBycp3EE1KC/wASn8CXBYzFJLVcDnx9mzlj8aYPnv0xdjKdjUhd2kVC2rTcZ0ljcpV8b2ILlCSUmly3ZLRYQHNgAAAAAAAe49E/apbOuZRqP8zWUYzfdKLe6/q18z6LoXEakVOnJSi1lNHx4e17G9vrixahv70Psy1i+nQD6QciFUPHbF9INpcpKpJ29R/a1pv+JHoPyyMlvRlGUeUk04vwaKNmqxg7Xtd+LqJcPe6rvRizu+4xrnaU8YUnjGMaeRBoL2jhmBJGfe3aUnCfsvPsPlLTgn38dDAqEFUDJpGFEyKbYVn0zIpxMOkzYWU45y3ndWcc20Eby02ROVOLTUFLVt53sLhhfjgbSy2bTpe178/ty4/JcjWW/aRNYljhzMmO1IfaRRt3Itzmaue1I/aRbqXvs7zxGH25NKP1KMyvV/1OZ+m2/pxsPVSx6ydxR9XHTK3VUcp/JYX8ZsO1Pb+3tIPckqk+SXDP9ThPaHbla/qutXk2+EY/DGPcgNYACAAAAAAAE4Ayra/nT0TzHuZu9l9pqtJ5pVZQfcm1/ueaZAHT7L0h1lhVYwn1xh/y4N1advKEvfhKL6NP6NI4zGrJcGy/C9a4oDtFTbttWTTmsPjGS0/qY+aXwVcdFNY8pHJYbQ8UZENqY+J+bIrq0c8qsf5H/mLkd79ZH+X/ANjlsNstfG/Murbj+2/MYOp08fFUz03oJfTX6mytr6FPGJ044xzXI409uv8AWPzLc9u/tN+YHZbna9ulrUjnonw+hrq3aa3hw35fOMV/mOR1NtvkmzEq7UqS4PBT4dTu+3O5rTjCHXG8/wCbKPKbb7a1a2fzkpy6yb07+5HjKlWUvebZSgLlzcSqS3pttloq4lIQAAAAAAABVFBkw108iGgIIJAEAAAAAAAAAAAASBBIwSALztZOl65Y3VUVOXepOLlHK6pS/wClllIyp3bjR9QksSqxqyfPMYuMF4Len5gYYAAAAAAABeqLSL5tagAWyAABAAAAAAgAJAAAkACSSQBXRjqWG86sACAAAAAH/9k=" alt="Latte Art" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-1000 ease-in-out" />
+          <div class="absolute inset-0 bg-gradient-to-t from-coffee to-transparent opacity-80"></div>
+          <h3 class="absolute bottom-6 left-6 text-3xl font-serif text-white tracking-wide">Artisan Latte</h3>
+          <span class="absolute bottom-7 right-6 text-xl text-coffee-accent font-medium">$6.00</span>
+        </div>
+        <div class="p-8 flex-1 flex flex-col">
+          <p class="text-gray-400 font-light leading-relaxed mb-6">Silky, perfectly textured micro-foam poured over a double shot of espresso. A harmonious balance of robust coffee and sweet milk, finished with beautiful latte art.</p>
+          <div class="mt-auto">
+            <span class="text-xs uppercase tracking-widest text-coffee-accent/70 font-medium">Origin: Ethiopia, Yirgacheffe</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="group bg-coffee flex flex-col rounded-sm overflow-hidden border border-white/5 hover:border-coffee-accent/30 transition-colors duration-500 hover:shadow-2xl hover:shadow-coffee-accent/5">
+        <div class="aspect-[4/3] overflow-hidden relative">
+          <img src="/assets/coffee3-CbAhKCG9.jpeg" alt="Cappuccino" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-1000 ease-in-out" />
+          <div class="absolute inset-0 bg-gradient-to-t from-coffee to-transparent opacity-80"></div>
+          <h3 class="absolute bottom-6 left-6 text-3xl font-serif text-white tracking-wide">Cappuccino</h3>
+          <span class="absolute bottom-7 right-6 text-xl text-coffee-accent font-medium">$5.50</span>
+        </div>
+        <div class="p-8 flex-1 flex flex-col">
+          <p class="text-gray-400 font-light leading-relaxed mb-6">Equal parts espresso, steamed milk, and airy milk foam. A classic Italian preparation that delivers a bold coffee flavor wrapped in a delicate, frothy texture.</p>
+          <div class="mt-auto">
+            <span class="text-xs uppercase tracking-widest text-coffee-accent/70 font-medium">Origin: Brazil, Cerrado</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-coffee-DEFAULT py-16 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
+      <h3 class="font-serif text-3xl text-white tracking-[0.2em] mb-6">L'ARÔME</h3>
+      <p class="text-xs text-gray-600 tracking-wider">&copy; 2026 L'ARÔME. ALL RIGHTS RESERVED.</p>
+    </div>
+  </footer>
+</body>
+</html>
